@@ -4,6 +4,6 @@ Welcome to the luna wiki!
 
 
 Contents:
-[1 Welcome to Luna ‐ Your browser, Your way](https://github.com/mediaexplorer74/luna/wiki/1-Welcome-to-Luna-%E2%80%90-Your-browser,-Your-way)
-[2 Build instructions for Luna (draft)](https://github.com/mediaexplorer74/luna/wiki/2-Build-instructions-for-Luna-(draft))
+- [1 Welcome to Luna ‐ Your browser, Your way](https://github.com/mediaexplorer74/luna/wiki/1-Welcome-to-Luna-%E2%80%90-Your-browser,-Your-way)
+- [2 Build instructions for Luna (draft)](https://github.com/mediaexplorer74/luna/wiki/2-Build-instructions-for-Luna-(draft))
 
